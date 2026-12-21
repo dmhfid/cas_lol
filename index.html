@@ -309,8 +309,8 @@
 
     <section class="promo-card">
       <div class="promo-label">Бонус до +500% к депозиту</div>
-      <button class="promo-btn" id="copyPromo" type="button" data-code="PROMO">
-        <span id="promoText">PROMO</span>
+      <button class="promo-btn" id="copyPromo" type="button" data-code="1w_12682">
+        <span id="promoText">1w_12682</span>
         <span aria-hidden="true">⧉</span>
       </button>
       <div class="promo-hint" id="promoHint">Скопируй и введи при регистрации</div>
@@ -412,7 +412,7 @@
       const btn = document.getElementById("copyPromo");
       const textEl = document.getElementById("promoText");
       const hintEl = document.getElementById("promoHint");
-      const code = btn.dataset.code || "PROMO";
+      const code = btn.dataset.code || "1w_12682";
 
       btn.addEventListener("click", async function () {
         try {
